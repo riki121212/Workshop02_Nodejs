@@ -54,7 +54,6 @@ The server will start on `http://localhost:3000`
 - `GET /about` → About page (about.html)
 - `GET /contact` → Contact page (contact.html)
 - `GET /styles/style.css` → CSS stylesheet
-- `GET /api/time` → Current date/time in JSON format
 - Any unknown path → 404 error page
 
 ## Testing the Server
@@ -62,11 +61,7 @@ The server will start on `http://localhost:3000`
 Once the server is running, you can test it:
 
 1. **Open in browser**: Navigate to `http://localhost:3000`
-2. **Test API endpoint**: Visit `http://localhost:3000/api/time` or use curl:
-   ```bash
-   curl http://localhost:3000/api/time
-   ```
-3. **Test 404 handling**: Visit any non-existent route like `http://localhost:3000/unknown`
+2. **Test 404 handling**: Visit any non-existent route like `http://localhost:3000/unknown`
 
 ## Implementation Details
 
@@ -83,15 +78,6 @@ The server maps incoming requests to appropriate files:
 - **500 Server Error**: Handled for unexpected server errors
 - All errors are logged to console for debugging
 
-### Bonus Feature
-The `/api/time` endpoint returns current date/time in JSON:
-```json
-{
-  "datetime": "2026-01-21T13:00:00.000Z",
-  "timestamp": 1769000000000
-}
-```
-
 ## Technologies Used
 
 - Node.js (core modules only)
@@ -103,3 +89,4 @@ The `/api/time` endpoint returns current date/time in JSON:
 Copyright © 2026 Jari Kovis, Laurea Fullstack 2026
 
 ISC
+
